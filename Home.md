@@ -1,9 +1,5 @@
 Welcome to the esp32_home_power_management wiki!
 
-Code for version 1 can be found here:
-
-https://github.com/kode2go/esp32_home_power_management/tree/main/v1
-
 # Basic Setup
 
 1. Purchase an ESP 32
@@ -32,6 +28,8 @@ And here:
 
 https://github.com/kode2go/esp32_home_power_management/blob/main/CP210x_Universal_Windows_Driver.zip
 
+The device manager will now show a new port you will use in the Arduino IDE
+
 7. Restart the Arduino IDE
 
 Now select for the ESP32 device its model is on Arduino IDE is DOIT ESP32 DEVKIT v1 - as written on the device itself.
@@ -40,5 +38,20 @@ Under Tools, choose the board and port:
 
 ![image](https://user-images.githubusercontent.com/29664888/210182665-2d4dadd3-17c8-4cc8-b71d-3a7a24ba153f.png)
 
+8. Paste and upload the code to a new sketch found here under `main.ino`:
+
+https://github.com/kode2go/esp32_home_power_management/tree/main/v1
+
+9. The serial monitor should show the IP: `192.168.4.1` and the measurements
+
+10. Connect your wifi to the `esp_32` webserver and then open a browser at the IP address
+
+11. You will see the measurements
+
+# Code Explanation
+
+# Circuit Overview:
+
+ 
 
 
