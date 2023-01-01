@@ -1,7 +1,5 @@
 Welcome to the esp32_home_power_management wiki!
 
-For the ESP32 device its model is on Arduino IDE is DOIT ESP32 DEVKIT v1 - as written on the device itself.
-
 Code for version 1 can be found here:
 
 https://github.com/kode2go/esp32_home_power_management/tree/main/v1
@@ -32,7 +30,15 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 
 And here:
 
+https://github.com/kode2go/esp32_home_power_management/blob/main/CP210x_Universal_Windows_Driver.zip
 
+7. Restart the Arduino IDE
+
+Now select for the ESP32 device its model is on Arduino IDE is DOIT ESP32 DEVKIT v1 - as written on the device itself.
+
+Under Tools, choose the board and port:
+
+![image](https://user-images.githubusercontent.com/29664888/210182665-2d4dadd3-17c8-4cc8-b71d-3a7a24ba153f.png)
 
 
 
