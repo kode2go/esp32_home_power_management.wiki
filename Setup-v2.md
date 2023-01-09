@@ -16,6 +16,7 @@ https://community.openenergymonitor.org/t/calibration-and-parameters-in-emonlib/
 https://innovatorsguru.com/sct-013-000/
 
 https://savjee.be/blog/Home-Energy-Monitor-ESP32-CT-Sensor-Emonlib/
+https://harivemula.com/2022/03/19/home-energy-monitoring-using-esp32/
 
 Home Energy Monitor Project: Current: https://www.youtube.com/watch?v=Z3YSHhS39Bc
 https://www.casler.org/wordpress/low-current-measurement-performance-of-the-sct013/
