@@ -29,3 +29,13 @@ https://community.home-assistant.io/t/esphome-ct-calmp-sct-013-000-and-nodemcu/1
 https://www.embedded.com/effective-use-of-filter-capacitors-to-clean-up-voltage-source-signals-in-portable-consumer-designs/
 
 https://stackoverflow.com/questions/61498846/espasyncwebserver-h-with-esp32
+
+https://learn.openenergymonitor.org/electricity-monitoring/ctac/calibration
+
+## Low performance
+
+https://www.casler.org/wordpress/low-current-measurement-performance-of-the-sct013/
+
+Research:
+
+https://community.home-assistant.io/t/esphome-ct-calmp-sct-013-000-and-nodemcu/174608/3
